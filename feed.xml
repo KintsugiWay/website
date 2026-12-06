@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Roku</title>
-    <link href="https://github.com/Nicoroku/website/feed.xml" rel="self" />
-    <link href="https://github.com/Nicoroku/website" />
+    <link href="https://nicoroku.github.io/website/feed.xml" rel="self" />
+    <link href="https://nicoroku.github.io/website" />
     <updated>2026-12-06T18:22:50+01:00</updated>
     <author>
         <name>Nico</name>
     </author>
-    <id>https://github.com/Nicoroku/website</id>
+    <id>https://nicoroku.github.io/website</id>
 
     <entry>
         <title>test 2</title>
         <author>
             <name>Nico</name>
         </author>
-        <link href="https://github.com/Nicoroku/website/test-2/"/>
-        <id>https://github.com/Nicoroku/website/test-2/</id>
+        <link href="https://nicoroku.github.io/website/test-2/"/>
+        <id>https://nicoroku.github.io/website/test-2/</id>
             <category term="Projekt"/>
 
         <updated>2026-12-06T18:21:21+01:00</updated>
@@ -27,8 +27,8 @@
         <author>
             <name>Nico</name>
         </author>
-        <link href="https://github.com/Nicoroku/website/test-1/"/>
-        <id>https://github.com/Nicoroku/website/test-1/</id>
+        <link href="https://nicoroku.github.io/website/test-1/"/>
+        <id>https://nicoroku.github.io/website/test-1/</id>
             <category term="Jounral"/>
 
         <updated>2026-12-06T18:21:18+01:00</updated>
