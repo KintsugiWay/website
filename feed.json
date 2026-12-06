@@ -2,12 +2,38 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "Roku",
     "description": "",
-    "home_page_url": "https://nicoroku.github.io/website",
-    "feed_url": "https://nicoroku.github.io/website/feed.json",
+    "home_page_url": "https://github.com/Nicoroku/website",
+    "feed_url": "https://github.com/Nicoroku/website/feed.json",
     "user_comment": "",
     "author": {
-        "name": "Roku"
+        "name": "Nico"
     },
     "items": [
+        {
+            "id": "https://github.com/Nicoroku/website/test-2/",
+            "url": "https://github.com/Nicoroku/website/test-2/",
+            "title": "test 2",
+            "author": {
+                "name": "Nico"
+            },
+            "tags": [
+                   "Projekt"
+            ],
+            "date_published": "2026-12-06T18:21:21+01:00",
+            "date_modified": "2026-12-06T18:22:43+01:00"
+        },
+        {
+            "id": "https://github.com/Nicoroku/website/test-1/",
+            "url": "https://github.com/Nicoroku/website/test-1/",
+            "title": "test 1",
+            "author": {
+                "name": "Nico"
+            },
+            "tags": [
+                   "Jounral"
+            ],
+            "date_published": "2026-12-06T18:21:18+01:00",
+            "date_modified": "2026-12-06T18:22:50+01:00"
+        }
     ]
 }
