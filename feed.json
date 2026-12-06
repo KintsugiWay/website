@@ -2,17 +2,18 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "Roku",
     "description": "",
-    "home_page_url": "https://nicoroku.github.io/website",
-    "feed_url": "https://nicoroku.github.io/website/feed.json",
+    "home_page_url": "https://KintsugiWay.github.io/website",
+    "feed_url": "https://KintsugiWay.github.io/website/feed.json",
     "user_comment": "",
     "author": {
         "name": "Nico"
     },
     "items": [
         {
-            "id": "https://nicoroku.github.io/website/test-2/",
-            "url": "https://nicoroku.github.io/website/test-2/",
+            "id": "https://KintsugiWay.github.io/website/test-2/",
+            "url": "https://KintsugiWay.github.io/website/test-2/",
             "title": "test 2",
+            "image": "https://KintsugiWay.github.io/website/media/posts/3/43563.jpg",
             "author": {
                 "name": "Nico"
             },
@@ -20,11 +21,11 @@
                    "Projekt"
             ],
             "date_published": "2026-12-06T18:21:21+01:00",
-            "date_modified": "2026-12-06T18:22:43+01:00"
+            "date_modified": "2026-12-06T19:37:11+01:00"
         },
         {
-            "id": "https://nicoroku.github.io/website/test-1/",
-            "url": "https://nicoroku.github.io/website/test-1/",
+            "id": "https://KintsugiWay.github.io/website/test-1/",
+            "url": "https://KintsugiWay.github.io/website/test-1/",
             "title": "test 1",
             "author": {
                 "name": "Nico"

@@ -1,21 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Roku</title>
-    <link href="https://nicoroku.github.io/website/feed.xml" rel="self" />
-    <link href="https://nicoroku.github.io/website" />
-    <updated>2026-12-06T18:22:50+01:00</updated>
+    <link href="https://KintsugiWay.github.io/website/feed.xml" rel="self" />
+    <link href="https://KintsugiWay.github.io/website" />
+    <updated>2026-12-06T19:37:11+01:00</updated>
     <author>
         <name>Nico</name>
     </author>
-    <id>https://nicoroku.github.io/website</id>
+    <id>https://KintsugiWay.github.io/website</id>
 
     <entry>
         <title>test 2</title>
         <author>
             <name>Nico</name>
         </author>
-        <link href="https://nicoroku.github.io/website/test-2/"/>
-        <id>https://nicoroku.github.io/website/test-2/</id>
+        <link href="https://KintsugiWay.github.io/website/test-2/"/>
+        <id>https://KintsugiWay.github.io/website/test-2/</id>
+        <media:content url="https://KintsugiWay.github.io/website/media/posts/3/43563.jpg" medium="image" />
             <category term="Projekt"/>
 
         <updated>2026-12-06T18:21:21+01:00</updated>
@@ -27,8 +28,8 @@
         <author>
             <name>Nico</name>
         </author>
-        <link href="https://nicoroku.github.io/website/test-1/"/>
-        <id>https://nicoroku.github.io/website/test-1/</id>
+        <link href="https://KintsugiWay.github.io/website/test-1/"/>
+        <id>https://KintsugiWay.github.io/website/test-1/</id>
             <category term="Jounral"/>
 
         <updated>2026-12-06T18:21:18+01:00</updated>
