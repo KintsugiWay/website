@@ -3,37 +3,10 @@
     <title>Roku</title>
     <link href="https://KintsugiWay.github.io/website/feed.xml" rel="self" />
     <link href="https://KintsugiWay.github.io/website" />
-    <updated>2026-12-06T19:37:11+01:00</updated>
+    <updated>1970-01-01T01:00:00+01:00</updated>
     <author>
         <name>Nico</name>
     </author>
     <id>https://KintsugiWay.github.io/website</id>
 
-    <entry>
-        <title>test 2</title>
-        <author>
-            <name>Nico</name>
-        </author>
-        <link href="https://KintsugiWay.github.io/website/test-2/"/>
-        <id>https://KintsugiWay.github.io/website/test-2/</id>
-        <media:content url="https://KintsugiWay.github.io/website/media/posts/3/43563.jpg" medium="image" />
-            <category term="Projekt"/>
-
-        <updated>2026-12-06T18:21:21+01:00</updated>
-            <summary></summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>test 1</title>
-        <author>
-            <name>Nico</name>
-        </author>
-        <link href="https://KintsugiWay.github.io/website/test-1/"/>
-        <id>https://KintsugiWay.github.io/website/test-1/</id>
-            <category term="Jounral"/>
-
-        <updated>2026-12-06T18:21:18+01:00</updated>
-            <summary></summary>
-        <content></content>
-    </entry>
 </feed>

@@ -9,32 +9,5 @@
         "name": "Nico"
     },
     "items": [
-        {
-            "id": "https://KintsugiWay.github.io/website/test-2/",
-            "url": "https://KintsugiWay.github.io/website/test-2/",
-            "title": "test 2",
-            "image": "https://KintsugiWay.github.io/website/media/posts/3/43563.jpg",
-            "author": {
-                "name": "Nico"
-            },
-            "tags": [
-                   "Projekt"
-            ],
-            "date_published": "2026-12-06T18:21:21+01:00",
-            "date_modified": "2026-12-06T19:37:11+01:00"
-        },
-        {
-            "id": "https://KintsugiWay.github.io/website/test-1/",
-            "url": "https://KintsugiWay.github.io/website/test-1/",
-            "title": "test 1",
-            "author": {
-                "name": "Nico"
-            },
-            "tags": [
-                   "Jounral"
-            ],
-            "date_published": "2026-12-06T18:21:18+01:00",
-            "date_modified": "2026-12-06T18:22:50+01:00"
-        }
     ]
 }
