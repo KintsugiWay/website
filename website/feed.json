@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "eeeeeee",
+    "description": "",
+    "home_page_url": "https://kinstugiway.gitbub.io/website",
+    "feed_url": "https://kinstugiway.gitbub.io/website/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "123"
+    },
+    "items": [
+    ]
+}
